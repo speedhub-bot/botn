@@ -45,9 +45,9 @@ logger = logging.getLogger("bouygues_bot")
 # ╔══════════════════════════════════════════════════════════╗
 #  CONFIGURATION — edit token here (same style as other bots)
 # ╚══════════════════════════════════════════════════════════╝
-BOT_TOKEN = "8519999205:AAHvFW4WUGQOO3DqwbuirfngkIk0NKntJTg"
-OWNER_ID = 8002687940
-OWNER_UN = "@DEADLINEHERE5"
+BOT_TOKEN = "8991194849:AAEwQAgRhzhFYs7PQcrRDnMsEkhkL9E5N9M"
+OWNER_ID = 7777018730
+OWNER_UN = "@akaza_isnt"
 PROXY = os.getenv("BT_PROXY", "").strip() or os.getenv("HTTPS_PROXY", "").strip() or None
 MAX_FILE_BYTES = 20 * 1024 * 1024
 MAX_BATCH_FILES = 50
